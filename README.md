@@ -150,27 +150,7 @@ This configuration helps maintain application availability while allowing capaci
 - Used AWS Systems Manager Session Manager and Run Command for instance management without SSH.
 - Configured Network ACL rules to control subnet-level traffic.
 
-## Screenshots
 
-### 1. Load Balancer Architecture
-
-![Application Load Balancer](screenshots/01-load-balancer-architecture.png)
-
-### 2. Healthy Target Group
-
-![Healthy Target Group](screenshots/02-target-group-healthy.png)
-
-### 3. Auto Scaling Group Configuration
-
-![Auto Scaling Group](screenshots/03-auto-scaling-group.png)
-
-### 4. Running EC2 Instances
-
-![EC2 Instances](screenshots/04-ec2-instances-running.png)
-
-### 5. Live Web Application
-
-![Live Website](screenshots/05-live-website.png)
 
 ## Challenges and Troubleshooting
 
